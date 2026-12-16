@@ -1,97 +1,111 @@
-# Olá, eu sou Vitor Henrique 👋
+<picture>
+  <source media="(max-width: 560px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" alt="V21 — Vitor Henrique Alves Santos, desenvolvedor Front-end em evolução Full Stack, São Paulo, Brasil" width="900">
+</picture>
 
-**Desenvolvedor Front-end | Desenvolvimento Full Stack**
+# Vitor Henrique Alves Santos
 
-Experiência profissional em aplicações web e e-commerce. Desenvolvo interfaces, integro APIs e construo projetos autorais com atenção à experiência do usuário, desempenho, qualidade do código e entrega de ponta a ponta.
+**Desenvolvedor Front-end · Desenvolvimento Full Stack**
 
-📍 São Paulo, Brasil · Aberto a oportunidades Front-end e Full Stack, preferencialmente remotas.
+Desenvolvo software e experiências web com base em experiência profissional em e-commerce. Meu foco é combinar engenharia, produto, experiência do usuário e entrega responsável, explorando também automações e IA aplicada ao desenvolvimento.
 
-[LinkedIn](https://www.linkedin.com/in/vitor-henriqueas/) · [Repositórios públicos](https://github.com/Vitor-HenriqueAS?tab=repositories)
-
-## Experiência profissional
-
-**Desenvolvedor Front-end — Livexa**
-
-- Desenvolvimento e manutenção de lojas virtuais em um ambiente que atendia aproximadamente 50 clientes.
-- Implementação de páginas, catálogo de produtos, filtros, buscas, carrinho, checkout e formulários.
-- Integração de APIs REST com JavaScript, Fetch e Axios; utilização de React em funcionalidades do checkout.
-- Otimização de carregamento e desempenho com Lighthouse, Core Web Vitals, lazy loading e redução de recursos.
-- Correções de interfaces responsivas, manutenção de código legado e versionamento com Git.
-
-## Tecnologias e práticas
-
-| Área | Tecnologias |
-| :--- | :--- |
-| Experiência profissional | JavaScript · HTML · CSS · Sass/SCSS · jQuery · React · Git · APIs REST |
-| Projetos Full Stack | TypeScript · Next.js · React · Vite · Tailwind CSS · Node.js · Fastify |
-| Dados, infraestrutura e tempo real | PostgreSQL · SQL · Drizzle ORM · Socket.IO · Docker · Cloudflare Workers |
-| Qualidade e entrega | Vitest · Playwright · GitHub Actions · SEO técnico · Lighthouse |
-
-Continuo aprofundando TypeScript, arquitetura de aplicações, backend, bancos de dados e inteligência artificial aplicada ao desenvolvimento de software.
-
-## Projetos autorais em destaque
-
-Projetos nos quais venho praticando arquitetura, resolução de problemas, desenvolvimento, testes e documentação de software.
-
-### BRASOPOLIS · Jogo multiplayer em tempo real
-
-Jogo de tabuleiro online para 2 a 4 participantes. Arquitetura com servidor autoritativo, sincronização de partidas, persistência e reconexão. O motor de regras é separado da interface e da infraestrutura para facilitar a evolução e os testes.
-
-**Stack:** TypeScript, React, Vite, Fastify, Socket.IO, PostgreSQL, Drizzle ORM e Docker.
-
-*Projeto privado.*
-
-### V21 Sites · Plataforma de sites para pequenos negócios
-
-Núcleo reutilizável para criar sites institucionais e páginas de conversão, com painel administrativo por instalação. O projeto prioriza experiência mobile-first, SEO, desempenho e manutenção modular.
-
-**Stack:** Next.js, React, TypeScript, Tailwind CSS e Cloudflare Workers (OpenNext).
-
-*Projeto privado.*
-
-### V21 Lab · Ferramentas web para gamers
-
-Aplicação de treino de reação, precisão de mira e movimentação. A lógica dos testes é separada da interface, com progresso local, pré-renderização de páginas para SEO e testes automatizados.
-
-**Stack:** React, TypeScript, Vite, Vitest e Playwright.
-
-[Visitar o V21 Lab](https://v21lab.com.br/) · *Código privado.*
-
-### V21 Transcribe · Transcrição de mídia
-
-Aplicação local de reconhecimento de fala para mídias autorizadas, com processamento via Whisper, edição do texto e exportação da transcrição.
-
-**Stack:** TypeScript, Node.js, Whisper e FFmpeg.
-
-*Projeto privado.*
-
-### Pokédex 2.0 · Aplicação web interativa
-
-Catálogo de Pokémon com informações, tipos e um minijogo de adivinhação com pontuação.
-
-**Stack:** Next.js, TypeScript e CSS.
-
-[Ver código e documentação](https://github.com/Vitor-HenriqueAS/Pokedex_2.0) · *Código público.*
-
-## Formação
-
-**Sistemas de Informação** — graduação com conclusão prevista para dezembro de 2026.
-
-## Como trabalho
-
-- Priorizo soluções que atendam a necessidades reais, com escopo claro e entregas incrementais.
-- Valorizo código legível, documentação, testes automatizados, acessibilidade e desempenho.
-- Utilizo ferramentas de IA como apoio ao planejamento e ao desenvolvimento, com revisão, validação e responsabilidade sobre o resultado.
-
-<details>
-<summary>English — Professional summary</summary>
-
-I am a front-end developer based in São Paulo, Brazil, with professional experience in e-commerce, web interfaces, REST API integration and web performance. I am expanding my full-stack skills through software projects involving React, TypeScript, Next.js, Node.js, PostgreSQL and cloud infrastructure.
-
-I am open to front-end and full-stack opportunities, preferably remote.
-
-</details>
+[**Portfólio V21**](https://v21lab.com.br/) · [LinkedIn](https://www.linkedin.com/in/vitor-henriqueas/) · [Projetos em destaque](#projetos-em-destaque)
 
 ---
 
-**Vamos conversar?** [LinkedIn](https://www.linkedin.com/in/vitor-henriqueas/)
+## Histórico de desenvolvimento
+
+`$ git log --graph --oneline` — metáfora visual da trajetória, não um histórico de commits reais.
+
+<picture>
+  <source media="(max-width: 560px)" srcset="assets/history-mobile.svg">
+  <img src="assets/history.svg" alt="Trajetória conceitual: formação em Sistemas de Informação, experiência Front-end na Livexa, projetos autorais e evolução Full Stack" width="900">
+</picture>
+
+Formação em Sistemas de Informação → experiência Front-end em e-commerce → projetos autorais → desenvolvimento Full Stack e automações.
+
+**Livexa — Desenvolvedor Front-end**
+
+- Desenvolvi e mantive lojas virtuais em um ambiente que atendia aproximadamente 50 clientes, com páginas, catálogo, filtros, busca, carrinho, checkout e formulários.
+- Integrei APIs REST com Fetch e Axios; utilizei React em funcionalidades do checkout e mantive interfaces com JavaScript, HTML, CSS/SCSS e jQuery.
+- Trabalhei com responsividade, acessibilidade, manutenção de código legado, Lighthouse, Core Web Vitals e otimizações de carregamento.
+
+**Formação:** Sistemas de Informação — conclusão prevista para dezembro de 2026.
+
+## Stack tecnológica
+
+<picture>
+  <source media="(max-width: 560px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack.svg" alt="Cinco módulos: front-end, back-end, ferramentas e qualidade, inteligência artificial e aprofundamento" width="900">
+</picture>
+
+- **Base técnica e experiência profissional:** HTML, CSS, SCSS, JavaScript, jQuery, Git e APIs REST. React foi aplicado no checkout.
+- **Prática em projetos:** TypeScript, React, Next.js, Node.js, Tailwind CSS, SQL, PostgreSQL e Cloudflare. Testes com Vitest e Playwright.
+- **Qualidade:** responsividade, SEO técnico, acessibilidade, performance web e Lighthouse.
+- **IA e ferramentas de desenvolvimento:** uso de assistentes para planejamento, implementação, documentação e revisão; validação por testes e leitura do código.
+- **Em aprofundamento:** TypeScript, React/Next.js, back-end, bancos de dados, arquitetura e inteligência artificial.
+
+## Projetos em destaque
+
+### V21 Lab — portfólio e produto web
+
+[![V21 Lab — produto web e portfólio](assets/projects/v21lab.svg)](https://v21lab.com.br/)
+
+Aplicação web com ferramentas de treino de reação, mira e movimentação. Projeto de produto digital com foco em experiência, desempenho e SEO.
+
+`React` · `TypeScript` · `Vite`
+
+**Acesso:** [Visitar V21 Lab](https://v21lab.com.br/). O código não é disponibilizado publicamente.
+
+### Pokédex 2.0 — aplicação interativa
+
+[![Pokédex 2.0 — catálogo e jogo interativo](assets/projects/pokedex.svg)](https://github.com/Vitor-HenriqueAS/Pokedex_2.0)
+
+Catálogo com informações de Pokémon e um minijogo de adivinhação com pontuação. Combina navegação, elementos de interface e interação.
+
+`Next.js` · `TypeScript` · `CSS`
+
+**Código público:** [Repositório](https://github.com/Vitor-HenriqueAS/Pokedex_2.0) · [Demo indicada na documentação](https://pokedex-2-vitor-henrique.vercel.app/)
+
+### Graph — projeto acadêmico colaborativo
+
+[![Graph — projeto acadêmico de dados](assets/projects/graph.svg)](https://github.com/Vitor-HenriqueAS/Graph)
+
+Projeto acadêmico em equipe, explorando ferramentas de visualização de dados e armazenamento com Python e SQLite.
+
+`Python` · `Streamlit` · `Pandas` · `Altair` · `SQLite`
+
+**Código público:** [Repositório](https://github.com/Vitor-HenriqueAS/Graph)
+
+[**Explorar outros repositórios públicos**](https://github.com/Vitor-HenriqueAS?tab=repositories)
+
+## Atividade no GitHub
+
+<picture>
+  <source media="(max-width: 560px)" srcset="assets/activity/public-mobile.svg">
+  <img src="assets/activity/public.svg" alt="Painel de repositórios públicos: inventário datado, sem estimativa de contribuições privadas" width="900">
+</picture>
+
+O painel mostra um snapshot dos repositórios públicos da conta, excluindo este repositório de perfil. Não mede experiência, código privado nem contribuições totais. A [atividade nativa do GitHub](https://github.com/Vitor-HenriqueAS#contribution-activity) apresenta o histórico real de contribuições; [dados do snapshot](data/activity.json).
+
+## Atualmente
+
+| Foco | Direção |
+| :--- | :--- |
+| **Desenvolvendo** | Produtos web autorais e soluções digitais |
+| **Estudando** | Full Stack, TypeScript, back-end, bancos de dados e IA |
+| **Interesses** | Automação, empreendedorismo digital, qualidade de software |
+| **Oportunidades** | Front-end e Full Stack, preferencialmente remotas |
+
+<details>
+<summary>English — professional summary</summary>
+
+I'm a front-end developer based in São Paulo, Brazil, with professional experience in e-commerce, REST API integration, React and web performance. I'm building full-stack skills through software projects and exploring automation and AI-assisted development. Open to front-end and full-stack opportunities, preferably remote.
+
+</details>
+
+## Contato
+
+[**Portfólio**](https://v21lab.com.br/) · [**LinkedIn**](https://www.linkedin.com/in/vitor-henriqueas/) · [**GitHub**](https://github.com/Vitor-HenriqueAS)
+
+[![V21 — Developer Interface](assets/footer.svg)](https://v21lab.com.br/)
