@@ -1,0 +1,79 @@
+{
+  "name": "Vitor Henrique Alves Santos",
+  "brand": "V21",
+  "role": "Desenvolvedor Front-end",
+  "direction": "Em evolução Full Stack",
+  "location": "São Paulo, Brasil",
+  "stack": [
+    {
+      "name": "Front-end",
+      "labels": [
+        "JavaScript · HTML · CSS/SCSS",
+        "React · jQuery"
+      ],
+      "icon": "code"
+    },
+    {
+      "name": "Back-end",
+      "labels": [
+        "Node.js · APIs REST",
+        "SQL · PostgreSQL (projetos)"
+      ],
+      "icon": "server"
+    },
+    {
+      "name": "Ferramentas & qualidade",
+      "labels": [
+        "Git · GitHub · Lighthouse",
+        "SEO técnico · acessibilidade"
+      ],
+      "icon": "git"
+    },
+    {
+      "name": "Inteligência artificial",
+      "labels": [
+        "IA aplicada ao desenvolvimento",
+        "Revisão · testes · automação"
+      ],
+      "icon": "spark"
+    },
+    {
+      "name": "Em aprofundamento",
+      "labels": [
+        "TypeScript · Next.js · Tailwind",
+        "Backend · arquitetura · dados"
+      ],
+      "icon": "layers"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "v21lab",
+      "name": "V21 Lab",
+      "type": "PORTFÓLIO / WEB",
+      "subtitle": "Treino de reação, mira e movimentação",
+      "icon": "target",
+      "accent": "#C6F174"
+    },
+    {
+      "slug": "pokedex",
+      "name": "Pokédex 2.0",
+      "type": "CÓDIGO PÚBLICO",
+      "subtitle": "Catálogo e jogo interativo",
+      "icon": "catalog",
+      "accent": "#F3BB78"
+    },
+    {
+      "slug": "graph",
+      "name": "Graph",
+      "type": "PROJETO ACADÊMICO COLABORATIVO",
+      "subtitle": "Exploração e visualização de dados",
+      "icon": "graph",
+      "accent": "#8ED1DC"
+    }
+  ],
+  "name_lines": [
+    "Vitor Henrique",
+    "Alves Santos"
+  ]
+}
