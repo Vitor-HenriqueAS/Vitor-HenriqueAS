@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" role="img" aria-labelledby="title desc">
+  <title id="title">Assinatura V21</title><desc id="desc">V21 — Developer Interface: Portfólio e contato profissional.</desc>
+
+  <rect x="1" y="1" width="898" height="74" rx="12" fill="#10161A" stroke="#38484E" stroke-width="2"/>
+  <rect x="20" y="20" width="65" height="36" rx="5" fill="#23312E" stroke="none" /><text x="52" y="44" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="23" font-weight="750" fill="#C6F174" text-anchor="middle">V21</text><text x="105" y="44" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="650" fill="#F3F5EE" >DEVELOPER INTERFACE</text><path d="M395 38 L845 38" stroke="#38484E" stroke-width="2" fill="none" /><circle cx="868" cy="38" r="5" fill="#C6F174" />
+</svg>
